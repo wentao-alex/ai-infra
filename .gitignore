@@ -1,0 +1,5 @@
+build/
+models/
+third_party/
+*.jpg
+*.png
